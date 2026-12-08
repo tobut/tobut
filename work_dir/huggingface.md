@@ -9,6 +9,11 @@ huggingface-cli login
 ```
 然后输入token，回车，y，回车
 
+# 临时改变下载为镜像地址（只在当前终端生效）
+```cmd
+export HF_ENDPOINT=https://hf-mirror.com
+```
+
 # 使用命令行进行模型下载
 ```cmd
 huggingface-cli download --resume-download meta-llama/Llama-2-13b-chat-hf
