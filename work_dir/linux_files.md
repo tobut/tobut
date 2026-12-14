@@ -21,3 +21,14 @@ du -sh *
 ```bash
 df -h
 ```
+
+# 卸载硬盘挂载
+采用正常卸载，不使用强制卸载：
+```bash
+udisksctl unmount --block-device /dev/sdd2 --no-user-interaction
+```
+
+卸载成功后，使用以下命令确认挂载状态：
+```bash
+lsblk -o NAME,TYPE,SIZE,FSTYPE,UUID,MOUNTPOINTS,TRAN /dev/sdd
+```
